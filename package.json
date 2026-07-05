@@ -1,0 +1,6 @@
+{
+  "name": "clarity-rag",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Clarity RAG — retrieval-augmented Q&A over your own documents."
+}
