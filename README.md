@@ -2,7 +2,7 @@
 
 A retrieval-augmented generation app for asking questions over your own documents (PDF, TXT, MD). Same dark-purple glass interface as Clarity AI / Clarity JPG. Static frontend + two tiny serverless functions, deployed on Vercel.
 
-**Live demo:** _add your Vercel URL here_
+**Live demo:** _https://tda-gen-agentic-ai-week5.vercel.app/_
 
 ---
 
